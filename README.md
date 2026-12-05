@@ -4,6 +4,8 @@ This repository holds the samples, the audits and the code for classically sampl
 
 Qubitwerk · Coolblack GmbH · 4 and 5 December 2026 · https://qubitwerk.com/en/research#quantenrechner
 
+Tracker submission: [#272](https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/272)
+
 ## Results
 
 ![time and certified fidelity](figures/dcs64_time_fidelity.svg)
