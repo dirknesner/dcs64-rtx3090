@@ -1,0 +1,39 @@
+{
+ "proben": 1389,
+ "verschiedene_bitfolgen": 1389,
+ "verschiedene_vorsilben": 1389,
+ "xeb": 1.0298589987272457,
+ "xeb_standardfehler": 0.03904120738677167,
+ "xeb_bootstrap95": [
+  0.954960855281385,
+  1.1064164523512543
+ ],
+ "groesstes_2hoch64_p": 10.459444346255635,
+ "kleinstes_2hoch64_p": 0.026536198815134252,
+ "blocksumme_mal_2hoch44": {
+  "mittel": 0.9998448574896307,
+  "streuung": 0.0009814456507838082,
+  "kleinste": 0.9968410846307608,
+  "groesste": 1.003755542866243
+ },
+ "treue_schaetzung_gleichverteilte_vorsilbe": 0.9998446166591064,
+ "sekunden_je_probe_mittel": 0.5337677585550928,
+ "sekunden_je_probe_groesste": 0.874515559989959,
+ "sekunden_start_bis_letzte_probe": [
+  759.0003029960208
+ ],
+ "laeufe": 1,
+ "t_letzte_probe": 758.9914639010094,
+ "xeb_mit_bezugswahrscheinlichkeiten": {
+  "xeb": 0.6283081010768086,
+  "standardfehler": 0.03792670283154728,
+  "hinweis": "alle Proben mit dem exakten Bezug bewertet; das ist die massgebliche XEB"
+ },
+ "pruefproben": {
+  "anzahl": 1389,
+  "rel_abweichung_p_median": 0.528133041585261,
+  "rel_abweichung_p_groesste": 859.0469684037511,
+  "xeb_dieser_proben_doppelt": 0.6283081010768086,
+  "xeb_dieser_proben_lauf": 1.0298589987272457
+ }
+}

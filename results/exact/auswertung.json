@@ -1,0 +1,34 @@
+{
+ "proben": 1389,
+ "verschiedene_bitfolgen": 1389,
+ "verschiedene_vorsilben": 1389,
+ "xeb": 1.0348381500497936,
+ "xeb_standardfehler": 0.03921594929710741,
+ "xeb_bootstrap95": [
+  0.9573830089014619,
+  1.1130692285203447
+ ],
+ "groesstes_2hoch64_p": 9.396860652219189,
+ "kleinstes_2hoch64_p": 0.04070085517983557,
+ "blocksumme_mal_2hoch44": {
+  "mittel": 0.9998560506289877,
+  "streuung": 0.000996011488776898,
+  "kleinste": 0.9964453970015991,
+  "groesste": 1.0028657292688132
+ },
+ "treue_schaetzung_gleichverteilte_vorsilbe": 0.9998558025800296,
+ "sekunden_je_probe_mittel": 1.3819462191138336,
+ "sekunden_je_probe_groesste": 1.7202749650459737,
+ "sekunden_start_bis_letzte_probe": [
+  1935.180665206979
+ ],
+ "laeufe": 1,
+ "t_letzte_probe": 1935.1709885549499,
+ "pruefproben": {
+  "anzahl": 64,
+  "rel_abweichung_p_median": 0.0015416560454118901,
+  "rel_abweichung_p_groesste": 0.004188554351366662,
+  "xeb_dieser_proben_doppelt": 1.2145632060273512,
+  "xeb_dieser_proben_lauf": 1.2144930408141725
+ }
+}

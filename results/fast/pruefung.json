@@ -1,0 +1,11 @@
+{
+ "bezug": "voll",
+ "pruefproben": 1389,
+ "mittlerer_verlust": 0.2114210156972055,
+ "obere_schranke_verlust_95": 0.23904436015301783,
+ "treue_untergrenze_95": 0.57905348581493,
+ "treue_obergrenze_bei_null_verlust": 0.9956957804264346,
+ "mittel_c": 0.7885789843027944,
+ "mittlere_treue_block": 0.6218701691969228,
+ "mittel_tv": 0.3074581751721988
+}

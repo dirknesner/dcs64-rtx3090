@@ -1,0 +1,11 @@
+{
+ "pruefproben": 1389,
+ "bloecke_gleich": 1389,
+ "mittlerer_verlust": 0.00019658897734199657,
+ "treue_untergrenze_95": 0.9942537034645721,
+ "obergrenze_bei_null_verlust": 0.9956957804264346,
+ "mittlere_treue_block": 0.9999968975246858,
+ "xeb_dieser_proben": 1.035066970609145,
+ "xeb_standardfehler": 0.039220607119934185,
+ "rel_abweichung_p_median": 0.001313845882587379
+}

@@ -1,0 +1,30 @@
+bereit: W=31, 32 Scheiben, Bezug in Genauigkeit voll
+Pruefprobe    0: c = 0.788639, Treue des Blocks 0.6217544, TV 3.1e-01, p doppelt 6.043489e-20 gegen Lauf 9.327371e-20, 4.2 s
+Pruefprobe    1: c = 0.788661, Treue des Blocks 0.6217251, TV 3.1e-01, p doppelt 8.576621e-20 gegen Lauf 6.528434e-20, 4.1 s
+Pruefprobe    2: c = 0.789504, Treue des Blocks 0.6223142, TV 3.1e-01, p doppelt 1.098861e-20 gegen Lauf 3.531905e-20, 4.1 s
+Pruefprobe    3: c = 0.788701, Treue des Blocks 0.6223271, TV 3.1e-01, p doppelt 1.920972e-20 gegen Lauf 1.375847e-19, 4.1 s
+Pruefprobe    4: c = 0.788917, Treue des Blocks 0.6222563, TV 3.1e-01, p doppelt 4.241417e-21 gegen Lauf 1.472438e-20, 4.1 s
+Pruefprobe   99: c = 0.788439, Treue des Blocks 0.6215939, TV 3.1e-01, p doppelt 1.106268e-19 gegen Lauf 1.361978e-19, 4.1 s
+Pruefprobe  199: c = 0.789038, Treue des Blocks 0.6221712, TV 3.1e-01, p doppelt 9.212324e-20 gegen Lauf 1.641992e-19, 4.1 s
+Pruefprobe  299: c = 0.788643, Treue des Blocks 0.6217598, TV 3.1e-01, p doppelt 1.121677e-19 gegen Lauf 5.121559e-20, 4.1 s
+Pruefprobe  399: c = 0.788162, Treue des Blocks 0.6218895, TV 3.1e-01, p doppelt 6.409054e-20 gegen Lauf 7.662187e-20, 4.1 s
+Pruefprobe  499: c = 0.788568, Treue des Blocks 0.6219280, TV 3.1e-01, p doppelt 5.489396e-21 gegen Lauf 1.407774e-20, 4.1 s
+Pruefprobe  599: c = 0.788103, Treue des Blocks 0.6216893, TV 3.1e-01, p doppelt 5.356150e-20 gegen Lauf 7.740227e-20, 4.1 s
+Pruefprobe  699: c = 0.789534, Treue des Blocks 0.6226393, TV 3.1e-01, p doppelt 2.606944e-20 gegen Lauf 8.429900e-20, 4.1 s
+Pruefprobe  799: c = 0.788104, Treue des Blocks 0.6216649, TV 3.1e-01, p doppelt 4.863041e-20 gegen Lauf 1.466396e-19, 4.1 s
+Pruefprobe  899: c = 0.788272, Treue des Blocks 0.6216114, TV 3.1e-01, p doppelt 1.518388e-19 gegen Lauf 1.434553e-19, 4.1 s
+Pruefprobe  999: c = 0.787642, Treue des Blocks 0.6214435, TV 3.1e-01, p doppelt 1.622969e-19 gegen Lauf 1.984851e-19, 4.1 s
+Pruefprobe 1099: c = 0.788905, Treue des Blocks 0.6219577, TV 3.1e-01, p doppelt 4.844154e-20 gegen Lauf 2.159971e-20, 4.1 s
+Pruefprobe 1199: c = 0.787954, Treue des Blocks 0.6213312, TV 3.1e-01, p doppelt 6.069779e-20 gegen Lauf 1.686667e-20, 4.1 s
+Pruefprobe 1299: c = 0.788353, Treue des Blocks 0.6216710, TV 3.1e-01, p doppelt 1.092479e-19 gegen Lauf 1.685057e-19, 4.1 s
+{
+ "bezug": "voll",
+ "pruefproben": 1389,
+ "mittlerer_verlust": 0.2114210156972055,
+ "obere_schranke_verlust_95": 0.23904436015301783,
+ "treue_untergrenze_95": 0.57905348581493,
+ "treue_obergrenze_bei_null_verlust": 0.9956957804264346,
+ "mittel_c": 0.7885789843027944,
+ "mittlere_treue_block": 0.6218701691969228,
+ "mittel_tv": 0.3074581751721988
+}

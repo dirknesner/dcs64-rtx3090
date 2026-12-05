@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="80.0" y1="40" x2="80.0" y2="380" stroke="#e6e6ef"/><text x="80.0" y="400" font-size="12" text-anchor="middle" fill="#444">600</text>
+<line x1="188.3" y1="40" x2="188.3" y2="380" stroke="#e6e6ef"/><text x="188.3" y="400" font-size="12" text-anchor="middle" fill="#444">900</text>
+<line x1="296.7" y1="40" x2="296.7" y2="380" stroke="#e6e6ef"/><text x="296.7" y="400" font-size="12" text-anchor="middle" fill="#444">1,200</text>
+<line x1="405.0" y1="40" x2="405.0" y2="380" stroke="#e6e6ef"/><text x="405.0" y="400" font-size="12" text-anchor="middle" fill="#444">1,500</text>
+<line x1="513.3" y1="40" x2="513.3" y2="380" stroke="#e6e6ef"/><text x="513.3" y="400" font-size="12" text-anchor="middle" fill="#444">1,800</text>
+<line x1="621.7" y1="40" x2="621.7" y2="380" stroke="#e6e6ef"/><text x="621.7" y="400" font-size="12" text-anchor="middle" fill="#444">2,100</text>
+<line x1="730.0" y1="40" x2="730.0" y2="380" stroke="#e6e6ef"/><text x="730.0" y="400" font-size="12" text-anchor="middle" fill="#444">2,400</text>
+<line x1="80" y1="380.0" x2="730" y2="380.0" stroke="#e6e6ef"/><text x="72" y="384.0" font-size="12" text-anchor="end" fill="#444">0.0</text>
+<line x1="80" y1="312.0" x2="730" y2="312.0" stroke="#e6e6ef"/><text x="72" y="316.0" font-size="12" text-anchor="end" fill="#444">0.2</text>
+<line x1="80" y1="244.0" x2="730" y2="244.0" stroke="#e6e6ef"/><text x="72" y="248.0" font-size="12" text-anchor="end" fill="#444">0.4</text>
+<line x1="80" y1="176.0" x2="730" y2="176.0" stroke="#e6e6ef"/><text x="72" y="180.0" font-size="12" text-anchor="end" fill="#444">0.6</text>
+<line x1="80" y1="108.0" x2="730" y2="108.0" stroke="#e6e6ef"/><text x="72" y="112.0" font-size="12" text-anchor="end" fill="#444">0.8</text>
+<line x1="80" y1="40.0" x2="730" y2="40.0" stroke="#e6e6ef"/><text x="72" y="44.0" font-size="12" text-anchor="end" fill="#444">1.0</text>
+<line x1="80" y1="261.3" x2="730" y2="261.3" stroke="#999" stroke-dasharray="3 4"/><line x1="177.5" y1="40" x2="177.5" y2="380" stroke="#999" stroke-dasharray="3 4"/>
+<circle cx="177.5" cy="261.3" r="7" fill="#7a7a7a"/>
+<text x="189.5" y="251.3" font-size="13" fill="#7a7a7a" text-anchor="start" font-weight="600">IBM Heron r3 (#245)</text>
+<circle cx="175.3" cy="71.3" r="7" fill="#b8651f"/>
+<text x="187.3" y="61.3" font-size="13" fill="#b8651f" text-anchor="start" font-weight="600">8 × NVIDIA H200 (#263)</text>
+<circle cx="137.4" cy="183.1" r="7" fill="#5143be"/>
+<text x="149.4" y="173.1" font-size="13" fill="#5143be" text-anchor="start" font-weight="600">1 × RTX 3090, fast</text>
+<circle cx="562.1" cy="42.0" r="7" fill="#2b2183"/>
+<text x="552.1" y="62.0" font-size="13" fill="#2b2183" text-anchor="end" font-weight="600">1 × RTX 3090, exact</text>
+<text x="405.0" y="426" font-size="13" text-anchor="middle" fill="#222">time for 1,389 samples (s)</text>
+<text transform="translate(20 210.0) rotate(-90)" font-size="13" text-anchor="middle" fill="#222">fidelity, 95 % lower bound</text>
+<text x="80" y="24" font-size="14" fill="#111" font-weight="700">ibm_boston_dcs_nq64_depth73_checks12 (#245): time and certified fidelity</text>
+</svg>

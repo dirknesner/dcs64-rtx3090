@@ -1,0 +1,16 @@
+bereit nach 15.6 s; 0 Proben schon da; Pruefproben 64
+Probe 0: 17 s seit Start, 1.720 s
+Probe 100: 155 s seit Start, 1.380 s
+Probe 200: 293 s seit Start, 1.382 s
+Probe 300: 432 s seit Start, 1.382 s
+Probe 400: 570 s seit Start, 1.381 s
+Probe 500: 708 s seit Start, 1.382 s
+Probe 600: 846 s seit Start, 1.382 s
+Probe 700: 984 s seit Start, 1.382 s
+Probe 800: 1123 s seit Start, 1.382 s
+Probe 900: 1261 s seit Start, 1.382 s
+Probe 1000: 1399 s seit Start, 1.382 s
+Probe 1100: 1537 s seit Start, 1.382 s
+Probe 1200: 1675 s seit Start, 1.382 s
+Probe 1300: 1814 s seit Start, 1.382 s
+fertig: 1389 Proben in diesem Lauf, 1935.2 s vom Start des Programms bis zur letzten gesicherten Probe
