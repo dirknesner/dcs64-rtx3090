@@ -67,7 +67,7 @@ Code comments and identifiers are in German.
   - The exact run used earlier revisions of `voll_lauf.py`, `proben_lauf.py` and `gpu_jit.py`. Its `gpu_jit.py` is `src/history/gpu_jit_exact_run.py`, and the checksum matches. The later revisions only add optional switches.
   - `pruef_doppelt.py`: the double-precision audit of the exact run, run on a rented A100. Every block was bit-identical to the RTX 3090.
 - `data`: reduced graphs, sign tables and orders.
-- `circuits`: the circuit without the 3 earliest T gates. The original circuit is attached to #245, SHA-256 7a0b8aa6…73e5.
+- `circuits`: IBM's original circuit from #245 as a zip (the qasm has SHA-256 7a0b8aa6…73e5) and the circuit without the 3 earliest T gates.
 
 ## Limits
 
